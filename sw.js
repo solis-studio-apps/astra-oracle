@@ -1,5 +1,5 @@
 /* 아스트라 오라클 service worker: network first, cache fallback (offline ready) */
-const CACHE_NAME = "astra-oracle-v1";
+const CACHE_NAME = "astra-oracle-v2";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
