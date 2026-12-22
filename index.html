@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>🔮 아스트라 오라클</title>
 <link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#1a102b">
+<meta name="theme-color" content="#0e142f">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -14,15 +14,18 @@
 <meta name="mobile-web-app-capable" content="yes">
 <style>
   :root {
-    --bg: linear-gradient(160deg, #1b1530 0%, #2b1d42 48%, #1d1b36 100%);
-    --card-bg: rgba(255, 255, 255, 0.96);
-    --ink: #241d35;
-    --ink-soft: #63587a;
-    --gold: #d4a656;
-    --gold-soft: #f6e7c5;
-    --pink: #e56b9a;
-    --sky: #5aa3e8;
-    --line: #e9e0f2;
+    /* 🎨 테마: 딥 인디고 & 스타라이트 골드 — 아스트라 오라클 */
+    --bg: linear-gradient(160deg, #0b1026 0%, #162147 48%, #0d1533 100%);
+    --panel-a: #f5f7fc;
+    --panel-b: #edf1fa;
+    --card-bg: linear-gradient(180deg, var(--panel-a) 0%, var(--panel-b) 100%);
+    --ink: #1b2442;
+    --ink-soft: #4b5878;
+    --gold: #e9ca86;
+    --gold-soft: #fbf0d1;
+    --pink: #9ab4ff;
+    --sky: #f5d88f;
+    --line: #d3daec;
   }
 
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -74,14 +77,14 @@
     font-size: 26px;
     font-weight: 800;
     letter-spacing: -0.02em;
-    color: #fff5df;
-    text-shadow: 0 2px 12px rgba(212, 166, 86, 0.35);
+    color: #fbf0d1;
+    text-shadow: 0 2px 12px rgba(233, 202, 134, 0.35);
   }
 
   .app-sub {
     margin: 5px 0 0;
     font-size: 13.5px;
-    color: #d6c8eb;
+    color: #b9c9e6;
   }
 
   .clock-pill {
@@ -92,8 +95,8 @@
     padding: 5px 13px;
     border-radius: 999px;
     background: rgba(255, 255, 255, 0.12);
-    border: 1px solid rgba(246, 213, 142, 0.45);
-    color: #fff2d4;
+    border: 1px solid rgba(233, 202, 134, 0.45);
+    color: #fbeec9;
     font-size: 13.5px;
     font-weight: 700;
     letter-spacing: -0.01em;
@@ -114,7 +117,7 @@
   .nav-tab {
     border: none;
     background: transparent;
-    color: #e4d9f5;
+    color: #cbd9f0;
     font-family: inherit;
     font-size: 14.5px;
     font-weight: 700;
@@ -125,8 +128,8 @@
   }
 
   .nav-tab.active {
-    background: linear-gradient(135deg, #f9e3ba 0%, #ffdbe9 100%);
-    color: #2b1d42;
+    background: linear-gradient(135deg, #f5e2b5 0%, #dbe3ff 100%);
+    color: #162147;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   }
 
@@ -139,15 +142,15 @@
     border-radius: 22px;
     padding: 16px;
     margin-bottom: 14px;
-    box-shadow: 0 12px 30px rgba(10, 6, 24, 0.32);
-    border: 1.5px solid rgba(255, 232, 189, 0.6);
+    box-shadow: 0 12px 30px rgba(6, 9, 21, 0.32);
+    border: 1.5px solid rgba(233, 202, 134, 0.6);
   }
 
   .panel-title {
     margin: 0 0 10px;
     font-size: 17px;
     font-weight: 800;
-    color: #2c2046;
+    color: #19274b;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -164,8 +167,8 @@
 
   .spread-btn {
     border: 1.5px solid var(--line);
-    background: #faf7ff;
-    color: #4a3d66;
+    background: #f2f5fb;
+    color: #324269;
     border-radius: 14px;
     padding: 10px 6px;
     font-family: inherit;
@@ -185,9 +188,9 @@
   }
 
   .spread-btn.active {
-    background: linear-gradient(135deg, #fff1d6 0%, #ffe6f0 100%);
-    border-color: #d69c47;
-    color: #2a1c40;
+    background: linear-gradient(135deg, #fdf8ea 0%, #f1f4ff 100%);
+    border-color: #e7be73;
+    color: #141d43;
   }
 
   .topic-chips {
@@ -198,9 +201,9 @@
   }
 
   .chip {
-    border: 1px solid #dfd4ee;
-    background: #f8f5fc;
-    color: #53466f;
+    border: 1px solid #c6d2e9;
+    background: #edf1fa;
+    color: #3a4a70;
     border-radius: 999px;
     padding: 6px 12px;
     font-family: inherit;
@@ -210,14 +213,14 @@
   }
 
   .chip.active {
-    background: #3a275c;
-    color: #fff3d6;
-    border-color: #3a275c;
+    background: #1c2d62;
+    color: #fbefca;
+    border-color: #1c2d62;
   }
 
   .q-input {
     width: 100%;
-    border: 1.5px solid #dfd4ee;
+    border: 1.5px solid #c6d2e9;
     border-radius: 14px;
     padding: 11px 12px;
     font-family: inherit;
@@ -239,9 +242,9 @@
   .opt-row > span { flex: 1; min-width: 0; }
 
   .toggle-pill {
-    border: 1.5px solid #d9cce9;
-    background: #f6f2fc;
-    color: #3c2b5e;
+    border: 1.5px solid #becae4;
+    background: #eaeff9;
+    color: #203264;
     border-radius: 999px;
     padding: 5px 12px;
     font-family: inherit;
@@ -253,9 +256,9 @@
   }
 
   .toggle-pill.on {
-    background: #3c2b5e;
-    color: #ffeec8;
-    border-color: #3c2b5e;
+    background: #203264;
+    color: #fbebbf;
+    border-color: #203264;
   }
 
   .primary-btn {
@@ -266,10 +269,10 @@
     font-family: inherit;
     font-size: 16px;
     font-weight: 800;
-    color: #26183b;
-    background: linear-gradient(135deg, #f9d98c 0%, #ffb7d1 100%);
+    color: #0f1438;
+    background: linear-gradient(135deg, #f8dc8d 0%, #b9c9ff 100%);
     cursor: pointer;
-    box-shadow: 0 6px 16px rgba(212, 166, 86, 0.3);
+    box-shadow: 0 6px 16px rgba(233, 202, 134, 0.3);
   }
 
   .primary-btn:active { transform: scale(0.985); }
@@ -279,7 +282,7 @@
     text-align: center;
     font-size: 14.5px;
     font-weight: 700;
-    color: #ffeec8;
+    color: #fbebbf;
     margin: 4px 0 10px;
   }
 
@@ -293,8 +296,8 @@
   .tarot-back-pick {
     aspect-ratio: 2 / 3.1;
     border-radius: 10px;
-    border: 1.5px solid rgba(244, 211, 138, 0.78);
-    background: linear-gradient(145deg, #322154 0%, #1e1336 100%);
+    border: 1.5px solid rgba(233, 202, 134, 0.78);
+    background: linear-gradient(145deg, #17295a 0%, #090e2e 100%);
     box-shadow: 0 5px 12px rgba(0, 0, 0, 0.35);
     display: flex;
     flex-direction: column;
@@ -311,20 +314,20 @@
     position: absolute;
     inset: 4px;
     border-radius: 7px;
-    border: 1px dashed rgba(244, 211, 138, 0.48);
+    border: 1px dashed rgba(233, 202, 134, 0.48);
     pointer-events: none;
   }
 
   .tarot-back-pick span {
     font-size: 17px;
-    color: #f6d58e;
+    color: #f5d88f;
   }
 
   .tarot-back-pick.picked {
     transform: translateY(-6px) scale(1.04);
-    border-color: #ff9ec4;
-    background: linear-gradient(145deg, #562b69 0%, #311947 100%);
-    box-shadow: 0 0 16px rgba(255, 165, 206, 0.65);
+    border-color: #9ab4ff;
+    background: linear-gradient(145deg, #251e70 0%, #11154d 100%);
+    box-shadow: 0 0 16px rgba(154, 180, 255, 0.65);
   }
 
   .tarot-back-pick.picked::after {
@@ -335,7 +338,7 @@
     width: 19px;
     height: 19px;
     border-radius: 50%;
-    background: #ff77aa;
+    background: #3f63e0;
     color: #fff;
     font-size: 11px;
     font-weight: 900;
@@ -367,13 +370,13 @@
     width: 66px;
     height: 104px;
     border-radius: 10px;
-    border: 1.5px solid rgba(255, 224, 152, 0.72);
-    background: linear-gradient(145deg, #2e1b4d 0%, #170d2e 100%);
-    box-shadow: 0 8px 18px rgba(10, 4, 24, 0.45);
+    border: 1.5px solid rgba(233, 202, 134, 0.72);
+    background: linear-gradient(145deg, #122054 0%, #060b24 100%);
+    box-shadow: 0 8px 18px rgba(6, 9, 21, 0.45);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #f6d58e;
+    color: #f5d88f;
     font-size: 19px;
   }
 
@@ -382,7 +385,7 @@
     position: absolute;
     inset: 4px;
     border-radius: 7px;
-    border: 1px dashed rgba(244, 211, 138, 0.46);
+    border: 1px dashed rgba(233, 202, 134, 0.46);
   }
 
   @keyframes riffleLeft {
@@ -422,9 +425,9 @@
   }
 
   .ghost-btn {
-    border: 1px solid rgba(255, 238, 200, 0.45);
+    border: 1px solid rgba(233, 202, 134, 0.45);
     background: rgba(255, 255, 255, 0.12);
-    color: #fff2d4;
+    color: #fbeec9;
     border-radius: 12px;
     padding: 8px 12px;
     font-family: inherit;
@@ -443,7 +446,7 @@
 
   .slot-card {
     background: rgba(255, 255, 255, 0.1);
-    border: 1.5px solid rgba(246, 213, 142, 0.55);
+    border: 1.5px solid rgba(233, 202, 134, 0.55);
     border-radius: 16px;
     padding: 10px 8px;
     text-align: center;
@@ -451,15 +454,15 @@
   }
 
   .slot-card.active {
-    background: rgba(255, 240, 206, 0.22);
-    border-color: #ffd67f;
-    box-shadow: 0 0 16px rgba(249, 217, 140, 0.3);
+    background: rgba(233, 202, 134, 0.22);
+    border-color: #fddb87;
+    box-shadow: 0 0 16px rgba(233, 202, 134, 0.3);
   }
 
   .slot-role {
     font-size: 12px;
     font-weight: 700;
-    color: #ffdca1;
+    color: #fcdd9f;
     margin-bottom: 6px;
   }
 
@@ -468,9 +471,9 @@
     height: 108px;
     margin: 0 auto 7px;
     border-radius: 10px;
-    background: linear-gradient(160deg, #fffdf8 0%, #f9eed8 100%);
-    border: 2px solid #d4a656;
-    color: #2b1d42;
+    background: linear-gradient(160deg, #fafbfd 0%, #fcf4df 100%);
+    border: 2px solid #e9ca86;
+    color: #162147;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -480,8 +483,8 @@
   }
 
   .mini-face.rev {
-    background: linear-gradient(160deg, #f3eef9 0%, #e4dbf2 100%);
-    border-color: #9e84c7;
+    background: linear-gradient(160deg, #ecf0fc 0%, #d7e1fb 100%);
+    border-color: #6578b0;
   }
 
   .mini-face.rev .face-svg {
@@ -493,13 +496,13 @@
     height: 108px;
     margin: 0 auto 7px;
     border-radius: 10px;
-    background: linear-gradient(145deg, #322154 0%, #1d1234 100%);
-    border: 2px solid #f2cf84;
+    background: linear-gradient(145deg, #17295a 0%, #080b2a 100%);
+    border: 2px solid #f4d890;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    color: #f6d58e;
+    color: #f5d88f;
     font-size: 24px;
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
   }
@@ -607,20 +610,20 @@
     width: 84px;
     height: 126px;
     border-radius: 12px;
-    background: linear-gradient(160deg, #fffdf8 0%, #f8ebd1 100%);
-    border: 2px solid #d4a656;
+    background: linear-gradient(160deg, #fafbfd 0%, #fcf4df 100%);
+    border: 2px solid #e9ca86;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
     padding: 6px;
-    box-shadow: 0 6px 16px rgba(45, 29, 71, 0.14);
+    box-shadow: 0 6px 16px rgba(22, 33, 71, 0.14);
   }
 
   .big-face.rev {
-    background: linear-gradient(160deg, #f4effa 0%, #e5dcf3 100%);
-    border-color: #967cc2;
+    background: linear-gradient(160deg, #ecf0fc 0%, #d7e1fb 100%);
+    border-color: #6578b0;
   }
 
   .big-face.rev .face-svg {
@@ -631,7 +634,7 @@
     margin: 0;
     font-size: 20px;
     font-weight: 800;
-    color: #241a38;
+    color: #111734;
   }
 
   .detail-en {
@@ -651,13 +654,13 @@
     font-weight: 700;
     padding: 3px 8px;
     border-radius: 999px;
-    background: #f3edf9;
-    color: #4b386f;
+    background: #e3e8f6;
+    color: #2b3e74;
   }
 
   .badge.up { background: #e3f7ec; color: #1a6b44; }
   .badge.rev { background: #fde7f0; color: #a82b5a; }
-  .badge.gold { background: #fff2d6; color: #8c5a10; }
+  .badge.gold { background: #fdf8ea; color: #7c5d22; }
 
   .kw-list {
     display: flex;
@@ -671,14 +674,14 @@
     font-weight: 700;
     padding: 5px 10px;
     border-radius: 10px;
-    background: #faf6ff;
-    border: 1px solid #e7dcf5;
-    color: #402e63;
+    background: #f1f4fb;
+    border: 1px solid #ced9f0;
+    color: #223568;
   }
 
   .sec-box {
-    background: #fcfaff;
-    border: 1px solid #ece3f6;
+    background: #f5f7fc;
+    border: 1px solid #d6def2;
     border-radius: 14px;
     padding: 12px;
     margin-bottom: 9px;
@@ -688,20 +691,20 @@
     margin: 0 0 5px;
     font-size: 14.5px;
     font-weight: 800;
-    color: #362557;
+    color: #1b2c5d;
   }
 
   .sec-box p {
     margin: 0;
     font-size: 14.5px;
     line-height: 1.62;
-    color: #2d253d;
+    color: #202940;
     word-break: keep-all;
   }
 
   .advice-box {
-    background: linear-gradient(135deg, #fff5dc 0%, #ffeaf2 100%);
-    border: 1.5px solid #f0cf88;
+    background: linear-gradient(135deg, #fdf8ea 0%, #f1f4ff 100%);
+    border: 1.5px solid #f2d792;
     border-radius: 14px;
     padding: 12px 13px;
     margin-top: 4px;
@@ -710,7 +713,7 @@
   .advice-box h4 {
     margin: 0 0 4px;
     font-size: 14.5px;
-    color: #7d4c08;
+    color: #6a5120;
   }
 
   .advice-box p {
@@ -718,7 +721,7 @@
     font-size: 14.5px;
     font-weight: 600;
     line-height: 1.6;
-    color: #3d2817;
+    color: #2c2c3e;
   }
 
   /* 도감 검색 & 목록 */
@@ -736,8 +739,8 @@
   }
 
   .dict-item {
-    border: 1.5px solid #ebe2f5;
-    background: #fdfbff;
+    border: 1.5px solid #d5ddf0;
+    background: #f6f7fc;
     border-radius: 14px;
     padding: 10px;
     text-align: left;
@@ -757,13 +760,13 @@
   .dict-item-name {
     font-size: 15.5px;
     font-weight: 800;
-    color: #291e40;
+    color: #172344;
     margin-bottom: 3px;
   }
 
   .dict-item-kw {
     font-size: 12.5px;
-    color: #5c5074;
+    color: #445173;
     line-height: 1.4;
   }
 
@@ -782,8 +785,8 @@
 
   /* 기록 카드 */
   .hist-item {
-    border: 1.5px solid #ebe2f5;
-    background: #fdfbff;
+    border: 1.5px solid #d5ddf0;
+    background: #f6f7fc;
     border-radius: 14px;
     padding: 12px;
     margin-bottom: 9px;
@@ -801,13 +804,13 @@
   .hist-q {
     font-size: 15px;
     font-weight: 800;
-    color: #2b1f44;
+    color: #182649;
     margin-bottom: 6px;
   }
 
   .hist-cards {
     font-size: 13.5px;
-    color: #493c66;
+    color: #314269;
     line-height: 1.5;
   }
 
@@ -826,7 +829,7 @@
   .modal-backdrop {
     position: fixed;
     inset: 0;
-    background: rgba(15, 10, 28, 0.66);
+    background: rgba(6, 9, 21, 0.66);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -860,7 +863,7 @@
     min-height: 54px;
     border: none;
     background: transparent;
-    color: #e9ddf8;
+    color: #d1dcf2;
     font-family: inherit;
     font-size: 13.5px;
     font-weight: 800;
@@ -878,8 +881,8 @@
   .sys-tab .sys-emoji { font-size: 19px; line-height: 1; }
   .sys-tab .sys-label { white-space: nowrap; }
   .sys-tab.active {
-    background: linear-gradient(135deg, #f9e3ba 0%, #ffdbe9 100%);
-    color: #2b1d42;
+    background: linear-gradient(135deg, #f5e2b5 0%, #dbe3ff 100%);
+    color: #162147;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
   }
 
@@ -920,17 +923,17 @@
     margin-bottom: 5px;
     font-size: 13px;
     font-weight: 800;
-    color: #6b3f83;
-    background: #f5edfb;
+    color: #312e88;
+    background: #e4e7f7;
     border-radius: 999px;
     padding: 3px 10px;
   }
   .mode-note {
     font-size: 14.5px;
     line-height: 1.6;
-    color: #54486d;
-    background: #f8f4fd;
-    border: 1px solid #e7dcf4;
+    color: #3d4b6e;
+    background: #edf1fa;
+    border: 1px solid #ced9ef;
     border-radius: 12px;
     padding: 10px 12px;
     margin-bottom: 12px;
@@ -941,52 +944,52 @@
     font-size: 15px;
     line-height: 1.62;
     font-weight: 800;
-    color: #3b2461;
+    color: #182a68;
     word-break: keep-all;
   }
   .mode-note .mn-detail {
     margin: 8px 0 0;
     padding-top: 8px;
-    border-top: 1px dashed #ddd0ee;
+    border-top: 1px dashed #c2cfe9;
     font-size: 14.5px;
     line-height: 1.6;
-    color: #54486d;
+    color: #3d4b6e;
     word-break: keep-all;
   }
   .len-spread-row, .ich-mode-row { grid-template-columns: repeat(2, 1fr); }
   .slot-card { min-height: 136px; }
   .slot-card .media-face { min-height: 74px; }
-  .len-num { font-size: 13px; font-weight: 800; color: #8b5a14; line-height: 1.2; }
+  .len-num { font-size: 13px; font-weight: 800; color: #7c5d22; line-height: 1.2; }
   .len-symbol { font-size: 32px; line-height: 1.1; }
   .ora-symbol { font-size: 34px; line-height: 1.1; }
-  .face-num-sm { font-size: 15px; font-weight: 900; color: #8b5a14; line-height: 1.1; }
+  .face-num-sm { font-size: 15px; font-weight: 900; color: #7c5d22; line-height: 1.1; }
   .pol-badge { font-size: 13px; font-weight: 800; padding: 4px 9px; border-radius: 999px; }
   .pol-pos { background: #e3f7ec; color: #196b45; }
-  .pol-neu { background: #eef1fb; color: #3d4d80; }
+  .pol-neu { background: #edf1fa; color: #4b5878; }
   .pol-cau { background: #fde7f0; color: #a82b5a; }
-  .play-badge { font-size: 13.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: #fff2d6; color: #7d4c08; }
+  .play-badge { font-size: 13.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: #fdf8ea; color: #6a5120; }
   .combo-box {
-    background: #f7f1fd;
-    border: 1.5px solid #e2d2f4;
+    background: #eaeef9;
+    border: 1.5px solid #c5d1ee;
     border-radius: 18px;
     padding: 13px 14px;
     margin-bottom: 14px;
-    color: #2d253d;
+    color: #202940;
   }
-  .combo-box h4 { margin: 0 0 6px; font-size: 16px; font-weight: 800; color: #472c6c; }
+  .combo-box h4 { margin: 0 0 6px; font-size: 16px; font-weight: 800; color: #1e2e73; }
   .combo-box p { margin: 0; font-size: 15px; line-height: 1.65; word-break: keep-all; }
   .combo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
   .combo-mini {
     background: #fff;
-    border: 1px solid #e7dcf5;
+    border: 1px solid #ced9f0;
     border-radius: 12px;
     padding: 8px 10px;
     font-size: 14px;
     line-height: 1.45;
     font-weight: 700;
-    color: #3a295c;
+    color: #1e3162;
   }
-  .combo-mini small { display: block; font-size: 13px; font-weight: 600; color: #6b5f84; margin-top: 2px; }
+  .combo-mini small { display: block; font-size: 13px; font-weight: 600; color: #526082; margin-top: 2px; }
 
   /* ===== 룬 스톤 ===== */
   .pouch-stage { display: flex; flex-direction: column; align-items: center; gap: 9px; margin: 4px 0 14px; }
@@ -994,8 +997,8 @@
     width: 98px;
     height: 98px;
     border-radius: 50% 50% 46% 46%;
-    background: radial-gradient(circle at 35% 30%, #6d4a9e 0%, #3a2560 55%, #241640 100%);
-    border: 2px solid #d4a656;
+    background: radial-gradient(circle at 35% 30%, #364da2 0%, #192c67 55%, #0d1740 100%);
+    border: 2px solid #e9ca86;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1009,7 +1012,7 @@
     top: -9px;
     width: 46px;
     height: 17px;
-    border: 3px solid #d4a656;
+    border: 3px solid #e9ca86;
     border-bottom: none;
     border-radius: 24px 24px 0 0;
   }
@@ -1019,47 +1022,47 @@
     25% { transform: rotate(-14deg) translateY(-7px); }
     75% { transform: rotate(14deg) translateY(-7px); }
   }
-  .pouch-hint { font-size: 14px; font-weight: 700; color: #ffeec8; text-align: center; line-height: 1.45; }
-  .panel .pouch-hint { color: #5b3a86; }
+  .pouch-hint { font-size: 14px; font-weight: 700; color: #fbebbf; text-align: center; line-height: 1.45; }
+  .panel .pouch-hint { color: #28398c; }
   .rune-stone-mini {
     width: 82px;
     height: 82px;
     margin: 0 auto 7px;
     border-radius: 50%;
-    background: radial-gradient(circle at 32% 28%, #8b7fa8 0%, #5a4b7c 45%, #34264f 100%);
-    border: 2.5px solid #e2c27c;
+    background: radial-gradient(circle at 32% 28%, #6e83a7 0%, #3c507d 45%, #1e2c54 100%);
+    border: 2.5px solid #ebd396;
     display: flex;
     align-items: center;
     justify-content: center;
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35), inset 0 -4px 8px rgba(0, 0, 0, 0.3);
-    color: #fff3d6;
+    color: #fbefca;
   }
   .rune-stone-mini .rune-glyph { font-size: 42px; line-height: 1; }
   .rune-stone-mini.rev .rune-glyph { transform: rotate(180deg); display: inline-block; }
-  .rune-stone-mini.unflipped { font-size: 30px; font-weight: 900; color: #f6d58e; }
+  .rune-stone-mini.unflipped { font-size: 30px; font-weight: 900; color: #f5d88f; }
   .rune-stone-big {
     width: 106px;
     height: 106px;
     border-radius: 50%;
-    background: radial-gradient(circle at 32% 28%, #8b7fa8 0%, #5a4b7c 45%, #34264f 100%);
-    border: 3px solid #e2c27c;
+    background: radial-gradient(circle at 32% 28%, #6e83a7 0%, #3c507d 45%, #1e2c54 100%);
+    border: 3px solid #ebd396;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    box-shadow: 0 8px 18px rgba(45, 29, 71, 0.25), inset 0 -5px 10px rgba(0, 0, 0, 0.3);
-    color: #fff3d6;
+    box-shadow: 0 8px 18px rgba(22, 33, 71, 0.25), inset 0 -5px 10px rgba(0, 0, 0, 0.3);
+    color: #fbefca;
   }
   .rune-stone-big .rune-glyph { font-size: 58px; line-height: 1; }
   .rune-stone-big.rev .rune-glyph { transform: rotate(180deg); display: inline-block; }
   .rune-norev {
-    background: #f4f0fb;
-    border: 1.5px solid #ddd0ed;
+    background: #e7eef8;
+    border: 1.5px solid #c2cee8;
     border-radius: 14px;
     padding: 11px 12px;
     font-size: 14.5px;
     line-height: 1.62;
-    color: #4d3d6b;
+    color: #31416e;
     margin-bottom: 10px;
     word-break: keep-all;
   }
@@ -1071,9 +1074,9 @@
     width: 62px;
     height: 62px;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #f9e3ba 0%, #d4a656 60%, #a8772a 100%);
-    border: 2.5px solid #f6e7c5;
-    color: #2b1d42;
+    background: radial-gradient(circle at 35% 30%, #f5e2b5 0%, #e9ca86 60%, #b08a3c 100%);
+    border: 2.5px solid #fbf0d1;
+    color: #162147;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1091,78 +1094,78 @@
     text-align: center;
     font-size: 15px;
     font-weight: 700;
-    color: #ffeec8;
+    color: #fbebbf;
     line-height: 1.55;
     margin-bottom: 10px;
     min-height: 46px;
     word-break: keep-all;
   }
-  .panel .coin-result { color: #4a3570; }
-  .panel .ghost-btn { background: #f4eefb; border: 1.5px solid #d9cce9; color: #4a3570; }
+  .panel .coin-result { color: #273b75; }
+  .panel .ghost-btn { background: #e5eaf7; border: 1.5px solid #becae4; color: #273b75; }
   .hex-bars {
     background: rgba(255, 255, 255, 0.08);
-    border: 1.5px solid rgba(246, 213, 142, 0.45);
+    border: 1.5px solid rgba(233, 202, 134, 0.45);
     border-radius: 16px;
     padding: 12px 10px;
     display: flex;
     flex-direction: column;
     gap: 7px;
   }
-  .panel .hex-bars { background: #f8f4fd; border-color: #e3d6f2; }
+  .panel .hex-bars { background: #edf1fa; border-color: #c8d3ed; }
   .hex-row { display: grid; grid-template-columns: 76px 1fr 48px; align-items: center; gap: 8px; min-height: 24px; }
-  .hex-row-label { font-size: 13px; font-weight: 800; color: #f6d58e; text-align: right; white-space: nowrap; }
-  .panel .hex-row-label { color: #6b4a8f; }
+  .hex-row-label { font-size: 13px; font-weight: 800; color: #f5d88f; text-align: right; white-space: nowrap; }
+  .panel .hex-row-label { color: #384492; }
   .hex-bar-cell { display: flex; align-items: center; justify-content: center; }
   .line-yang, .line-yin, .line-empty { width: 100%; max-width: 210px; height: 14px; }
-  .line-yang { border-radius: 4px; background: linear-gradient(90deg, #5a3d86, #3a2560); }
+  .line-yang { border-radius: 4px; background: linear-gradient(90deg, #2b408c, #192c67); }
   .line-yin { display: flex; justify-content: space-between; }
-  .line-yin span { width: 44%; height: 100%; border-radius: 4px; background: linear-gradient(90deg, #5a3d86, #3a2560); }
-  .line-empty { border-radius: 4px; border: 1.5px dashed #b9a6d6; }
+  .line-yin span { width: 44%; height: 100%; border-radius: 4px; background: linear-gradient(90deg, #2b408c, #192c67); }
+  .line-empty { border-radius: 4px; border: 1.5px dashed #95aad3; }
   .line-move { font-size: 12.5px; font-weight: 900; color: #a82b5a; white-space: nowrap; }
   .panel .line-move { color: #b03a68; }
   .hex-result-card { display: flex; gap: 13px; align-items: center; }
-  .hex-glyph-big { font-size: 68px; line-height: 1; color: #3a2560; flex-shrink: 0; }
-  .hex-glyph-sm { font-size: 30px; line-height: 1; color: #4a3570; }
-  .hex-name { font-size: 22px; font-weight: 800; color: #241a38; margin: 0; line-height: 1.25; }
-  .hex-hanja { font-size: 16px; font-weight: 700; color: #6b5f84; }
-  .hex-meta-line { font-size: 14px; color: #5d5078; margin-top: 4px; line-height: 1.45; }
+  .hex-glyph-big { font-size: 68px; line-height: 1; color: #192c67; flex-shrink: 0; }
+  .hex-glyph-sm { font-size: 30px; line-height: 1; color: #273b75; }
+  .hex-name { font-size: 22px; font-weight: 800; color: #111734; margin: 0; line-height: 1.25; }
+  .hex-hanja { font-size: 16px; font-weight: 700; color: #526082; }
+  .hex-meta-line { font-size: 14px; color: #435278; margin-top: 4px; line-height: 1.45; }
   .ich-text-orig {
     font-size: 14.5px;
     line-height: 1.62;
-    color: #52426f;
+    color: #364571;
     font-family: "Hahmlet", "Pretendard", serif;
-    background: #f7f2fd;
+    background: #ebeff9;
     border-radius: 10px;
     padding: 9px 11px;
     margin-bottom: 8px;
     word-break: keep-all;
   }
   .line-item {
-    border: 1.5px solid #ece3f6;
-    background: #fcfaff;
+    border: 1.5px solid #d6def2;
+    background: #f5f7fc;
     border-radius: 13px;
     padding: 10px 12px;
     margin-bottom: 8px;
   }
   .line-item.moving {
-    border-color: #e56b9a;
+    border-color: #9ab4ff;
     background: #fff4f8;
-    box-shadow: 0 0 0 2px rgba(229, 107, 154, 0.15);
+    box-shadow: 0 0 0 2px rgba(154, 180, 255, 0.15);
   }
   .line-item-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
-  .line-item-label { font-size: 14px; font-weight: 900; color: #5b3a86; }
-  .line-item-orig { font-size: 14px; line-height: 1.55; color: #5a4a78; margin-bottom: 4px; word-break: keep-all; }
-  .line-item-hint { font-size: 15px; line-height: 1.6; color: #2d253d; word-break: keep-all; }
+  .line-item-label { font-size: 14px; font-weight: 900; color: #28398c; }
+  .line-item-orig { font-size: 14px; line-height: 1.55; color: #3c4c79; margin-bottom: 4px; word-break: keep-all; }
+  .line-item-hint { font-size: 15px; line-height: 1.6; color: #202940; word-break: keep-all; }
   .moving-badge { font-size: 12.5px; font-weight: 900; color: #fff; background: #c9467a; border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
   .ich-change-box {
-    background: linear-gradient(135deg, #fff5dc 0%, #ffeaf2 100%);
-    border: 1.5px solid #f0cf88;
+    background: linear-gradient(135deg, #fdf8ea 0%, #f1f4ff 100%);
+    border: 1.5px solid #f2d792;
     border-radius: 14px;
     padding: 12px 13px;
     margin-bottom: 10px;
   }
-  .ich-change-box h4 { margin: 0 0 5px; font-size: 15.5px; color: #7d4c08; }
-  .ich-change-box p { margin: 0; font-size: 15px; line-height: 1.62; color: #3d2817; word-break: keep-all; }
+  .ich-change-box h4 { margin: 0 0 5px; font-size: 15.5px; color: #6a5120; }
+  .ich-change-box p { margin: 0; font-size: 15px; line-height: 1.62; color: #2c2c3e; word-break: keep-all; }
   .ich-toggle-row { display: flex; gap: 8px; margin-bottom: 10px; }
   /* 어두운 보라 배경 위에서 선택된 버튼이 확실히 밝게 켜져 보이도록 전용 스타일 */
   .ich-toggle-row .chip {
@@ -1171,18 +1174,18 @@
     font-size: 15px;
     font-weight: 800;
     border-radius: 14px;
-    border: 1.5px solid rgba(255, 238, 200, 0.42);
+    border: 1.5px solid rgba(233, 202, 134, 0.42);
     background: rgba(255, 255, 255, 0.12);
-    color: #e8dcf8;
+    color: #d0dcf1;
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
     transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
   }
   .ich-toggle-row .chip.active {
-    background: linear-gradient(135deg, #f9e3ba 0%, #ffdbe9 100%);
-    color: #2b1d42;
-    border-color: #f2c76b;
+    background: linear-gradient(135deg, #f5e2b5 0%, #dbe3ff 100%);
+    color: #162147;
+    border-color: #f8d988;
     font-weight: 900;
-    box-shadow: 0 4px 14px rgba(249, 200, 120, 0.45), 0 0 0 2px rgba(249, 227, 186, 0.35);
+    box-shadow: 0 4px 14px rgba(233, 202, 134, 0.45), 0 0 0 2px rgba(233, 202, 134, 0.35);
   }
   .ich-toggle-row .chip.active::before { content: "✔ "; }
   .ich-view-banner {
@@ -1198,14 +1201,14 @@
     line-height: 1.35;
     word-break: keep-all;
   }
-  .ich-view-banner.main { background: #fff4da; border: 1.5px solid #e9c57e; color: #7d4c08; }
+  .ich-view-banner.main { background: #fdf8ea; border: 1.5px solid #efd393; color: #6a5120; }
   .ich-view-banner.changed { background: #fde7f0; border: 1.5px solid #eba5c2; color: #982350; }
   .ich-view-banner b { font-weight: 900; }
-  .ich-view-banner .ich-view-hex { font-size: 24px; line-height: 1; flex-shrink: 0; color: #3a2560; }
+  .ich-view-banner .ich-view-hex { font-size: 24px; line-height: 1; flex-shrink: 0; color: #192c67; }
   .ich-pair { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
   #ichResultHead .badge { white-space: normal; line-height: 1.35; word-break: keep-all; }
-  .dic-face-sm { width: 72px; height: 80px; margin: 0 auto 6px; border-radius: 12px; background: linear-gradient(160deg, #fffdf8 0%, #f8ebd1 100%); border: 2px solid #d4a656; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
-  .ich-dict-face { font-size: 34px; line-height: 1; margin-bottom: 4px; color: #4a3570; }
+  .dic-face-sm { width: 72px; height: 80px; margin: 0 auto 6px; border-radius: 12px; background: linear-gradient(160deg, #fafbfd 0%, #fcf4df 100%); border: 2px solid #e9ca86; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+  .ich-dict-face { font-size: 34px; line-height: 1; margin-bottom: 4px; color: #273b75; }
 
   /* ===== 결과 네모 번호 페이지 ===== */
   .pg-bar {
@@ -1219,10 +1222,10 @@
     gap: 9px;
     margin: 0 0 12px;
     padding: 8px 10px;
-    background: rgba(27, 21, 48, 0.92);
-    border: 1.5px solid rgba(246, 213, 142, 0.42);
+    background: rgba(11, 16, 38, 0.92);
+    border: 1.5px solid rgba(233, 202, 134, 0.42);
     border-radius: 16px;
-    box-shadow: 0 6px 16px rgba(10, 6, 24, 0.35);
+    box-shadow: 0 6px 16px rgba(6, 9, 21, 0.35);
   }
   .pg-btn {
     width: 48px;
@@ -1231,9 +1234,9 @@
     min-height: 48px;
     padding: 0;
     border-radius: 10px;
-    border: 2px solid rgba(246, 213, 142, 0.66);
+    border: 2px solid rgba(233, 202, 134, 0.66);
     background: rgba(255, 255, 255, 0.12);
-    color: #fff3d6;
+    color: #fbefca;
     font-family: inherit;
     font-size: 21px;
     font-weight: 800;
@@ -1246,18 +1249,18 @@
   }
   .pg-btn:active { transform: scale(0.93); }
   .pg-btn.active {
-    background: linear-gradient(135deg, #f9e3ba 0%, #ffdbe9 100%);
-    border-color: #f6c667;
-    color: #2b1d42;
+    background: linear-gradient(135deg, #f5e2b5 0%, #dbe3ff 100%);
+    border-color: #fbd885;
+    color: #162147;
     font-weight: 900;
-    box-shadow: 0 4px 14px rgba(249, 200, 120, 0.55), 0 0 0 2px rgba(249, 227, 186, 0.42);
+    box-shadow: 0 4px 14px rgba(233, 202, 134, 0.55), 0 0 0 2px rgba(233, 202, 134, 0.42);
     transform: translateY(-1px);
   }
   .pg-title {
     margin: 0 0 12px;
     font-size: 20px;
     font-weight: 900;
-    color: #2c2046;
+    color: #19274b;
     line-height: 1.35;
     letter-spacing: -0.02em;
     word-break: keep-all;
@@ -1265,7 +1268,7 @@
   .pg-role {
     font-size: 15px;
     font-weight: 800;
-    color: #8b5a14;
+    color: #7c5d22;
     margin-bottom: 8px;
     line-height: 1.4;
     word-break: keep-all;
@@ -1274,29 +1277,29 @@
     text-align: center;
     font-size: 15.5px;
     font-weight: 700;
-    color: #ffeec8;
+    color: #fbebbf;
     line-height: 1.55;
     margin: 2px 4px 14px;
     word-break: keep-all;
   }
-  .pg-hint b { color: #ffd67f; font-weight: 900; }
+  .pg-hint b { color: #fddb87; font-weight: 900; }
   .pg-empty-hint {
     text-align: center;
     padding: 24px 10px;
-    color: #54486d;
+    color: #3d4b6e;
     font-size: 15.5px;
     line-height: 1.7;
     word-break: keep-all;
   }
   .pg-empty-hint .pg-empty-emoji { font-size: 34px; margin-bottom: 4px; }
-  .pg-empty-hint b { display: block; font-size: 17.5px; color: #2b1e44; margin-bottom: 4px; }
+  .pg-empty-hint b { display: block; font-size: 17.5px; color: #172449; margin-bottom: 4px; }
   .pg-next-note {
     margin-top: 10px;
     padding: 10px 12px;
     border-radius: 12px;
-    background: #f7f1fd;
-    border: 1.5px solid #e2d2f4;
-    color: #452f6b;
+    background: #eaeef9;
+    border: 1.5px solid #c5d1ee;
+    color: #223571;
     font-size: 15px;
     font-weight: 700;
     line-height: 1.55;
@@ -1307,16 +1310,16 @@
     display: flex;
     gap: 10px;
     align-items: center;
-    background: #faf6ff;
-    border: 1px solid #e7dcf5;
+    background: #f1f4fb;
+    border: 1px solid #ced9f0;
     border-radius: 14px;
     padding: 9px 10px;
   }
   .sum-card .mini-face, .sum-card .rune-stone-mini { margin: 0; flex-shrink: 0; }
-  .sum-role { font-size: 14.5px; font-weight: 800; color: #8b5a14; line-height: 1.35; }
-  .sum-name { font-size: 17px; font-weight: 800; color: #241a38; line-height: 1.35; margin: 1px 0 3px; }
+  .sum-role { font-size: 14.5px; font-weight: 800; color: #7c5d22; line-height: 1.35; }
+  .sum-name { font-size: 17px; font-weight: 800; color: #111734; line-height: 1.35; margin: 1px 0 3px; }
   .sum-name .slot-dir { font-size: 13px; vertical-align: middle; }
-  .sum-kw { font-size: 14.5px; color: #5a4a78; line-height: 1.55; word-break: keep-all; }
+  .sum-kw { font-size: 14.5px; color: #3c4c79; line-height: 1.55; word-break: keep-all; }
   .sum-kw .kw-tok { display: inline-block; white-space: nowrap; margin-right: 2px; }
 
 
@@ -1329,9 +1332,9 @@
     align-items: center;
     justify-content: center;
     background:
-      radial-gradient(60% 44% at 50% 38%, rgba(126, 76, 200, 0.52) 0%, rgba(43, 24, 72, 0) 70%),
-      radial-gradient(42% 30% at 50% 40%, rgba(246, 213, 142, 0.16) 0%, rgba(43, 24, 72, 0) 70%),
-      linear-gradient(165deg, #2b1848 0%, #1a102b 54%, #110920 100%);
+      radial-gradient(60% 44% at 50% 38%, rgba(84, 116, 226, 0.52) 0%, rgba(22, 33, 71, 0) 70%),
+      radial-gradient(42% 30% at 50% 40%, rgba(233, 202, 134, 0.16) 0%, rgba(22, 33, 71, 0) 70%),
+      linear-gradient(165deg, #14204a 0%, #0b1026 54%, #060a18 100%);
     opacity: 1;
     visibility: visible;
     transition: opacity 0.5s ease, visibility 0s linear 0s;
@@ -1381,8 +1384,8 @@
     font-size: 28px;
     font-weight: 800;
     letter-spacing: 0.04em;
-    color: #fff5df;
-    text-shadow: 0 2px 14px rgba(212, 166, 86, 0.55), 0 0 30px rgba(246, 213, 142, 0.28);
+    color: #fbf0d1;
+    text-shadow: 0 2px 14px rgba(233, 202, 134, 0.55), 0 0 30px rgba(233, 202, 134, 0.28);
   }
   .vt-splash-dots {
     display: flex;
@@ -1395,8 +1398,8 @@
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #fff6d8 0%, #efd086 45%, #b9893c 100%);
-    box-shadow: 0 0 10px rgba(246, 213, 142, 0.8);
+    background: radial-gradient(circle at 35% 30%, #fbf2cc 0%, #f1d992 45%, #c6a258 100%);
+    box-shadow: 0 0 10px rgba(233, 202, 134, 0.8);
     animation: vt-splash-dot 1.05s ease-in-out infinite;
   }
   .vt-splash-dots span:nth-child(2) { animation-delay: 0.16s; }
@@ -1407,8 +1410,8 @@
     height: 3px;
     margin-top: 13px;
     border-radius: 999px;
-    background: rgba(246, 222, 150, 0.16);
-    box-shadow: inset 0 0 0 1px rgba(246, 222, 150, 0.14);
+    background: rgba(233, 202, 134, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(233, 202, 134, 0.14);
     overflow: hidden;
   }
   .vt-splash-hint {
@@ -1416,7 +1419,7 @@
     font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.02em;
-    color: rgba(230, 212, 255, 0.68);
+    color: rgba(204, 213, 242, 0.68);
     text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
   }
   .vt-splash-bar-fill {
@@ -1426,8 +1429,8 @@
     bottom: 0;
     width: 0%;
     border-radius: 999px;
-    background: linear-gradient(90deg, #b98a3e 0%, #e9c473 38%, #fff3c9 55%, #e2b566 78%, #f6e0a2 100%);
-    box-shadow: 0 0 12px rgba(246, 213, 142, 0.9);
+    background: linear-gradient(90deg, #c6a35b 0%, #f1d68f 38%, #fbf0c0 55%, #efcf8c 78%, #f4e1a1 100%);
+    box-shadow: 0 0 12px rgba(233, 202, 134, 0.9);
     animation: vt-splash-fill var(--vt-splash-dur, 3200ms) cubic-bezier(0.24, 0.72, 0.32, 1) forwards;
   }
   .vt-splash-bar-fill::after {
@@ -1485,9 +1488,9 @@
     justify-content: center;
     padding: calc(24px + env(safe-area-inset-top, 0px)) 18px calc(24px + env(safe-area-inset-bottom, 0px));
     background:
-      radial-gradient(64% 46% at 50% 30%, rgba(126, 76, 200, 0.5) 0%, rgba(43, 24, 72, 0) 72%),
-      radial-gradient(44% 30% at 50% 36%, rgba(246, 213, 142, 0.14) 0%, rgba(43, 24, 72, 0) 72%),
-      linear-gradient(165deg, #2b1848 0%, #1a102b 54%, #110920 100%);
+      radial-gradient(64% 46% at 50% 30%, rgba(84, 116, 226, 0.5) 0%, rgba(22, 33, 71, 0) 72%),
+      radial-gradient(44% 30% at 50% 36%, rgba(233, 202, 134, 0.14) 0%, rgba(22, 33, 71, 0) 72%),
+      linear-gradient(165deg, #14204a 0%, #0b1026 54%, #060a18 100%);
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
     opacity: 1;
@@ -1511,9 +1514,9 @@
     text-align: center;
     padding: 24px 18px 22px;
     border-radius: 24px;
-    background: linear-gradient(170deg, rgba(63, 36, 104, 0.84) 0%, rgba(29, 18, 52, 0.92) 100%);
-    border: 1.5px solid rgba(246, 213, 142, 0.52);
-    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 243, 201, 0.16);
+    background: linear-gradient(170deg, rgba(43, 57, 100, 0.84) 0%, rgba(11, 16, 38, 0.92) 100%);
+    border: 1.5px solid rgba(233, 202, 134, 0.52);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(233, 202, 134, 0.16);
   }
   .la-lock-card.la-shake { animation: la-lock-shake 0.36s ease; }
   @keyframes la-lock-shake {
@@ -1536,15 +1539,15 @@
     font-size: 25px;
     font-weight: 800;
     letter-spacing: 0.03em;
-    color: #fff5df;
-    text-shadow: 0 2px 12px rgba(212, 166, 86, 0.5), 0 0 24px rgba(246, 213, 142, 0.24);
+    color: #fbf0d1;
+    text-shadow: 0 2px 12px rgba(233, 202, 134, 0.5), 0 0 24px rgba(233, 202, 134, 0.24);
   }
   .la-lock-sub {
     margin: 8px 0 0;
     font-size: 15px;
     font-weight: 600;
     line-height: 1.55;
-    color: #e6d8f7;
+    color: #ccd8f0;
   }
   .la-lock-form {
     width: 100%;
@@ -1559,7 +1562,7 @@
     text-align: left;
     font-size: 14.5px;
     font-weight: 700;
-    color: #f3e4c4;
+    color: #efe2bf;
   }
   .la-lock-input-row {
     display: flex;
@@ -1572,9 +1575,9 @@
     height: 56px;
     padding: 0 14px;
     border-radius: 16px;
-    border: 1.5px solid rgba(246, 213, 142, 0.55);
+    border: 1.5px solid rgba(233, 202, 134, 0.55);
     background: rgba(255, 255, 255, 0.08);
-    color: #fff5df;
+    color: #fbf0d1;
     font-family: inherit;
     font-size: 22px;
     font-weight: 800;
@@ -1582,27 +1585,27 @@
     text-align: center;
     text-transform: uppercase;
     outline: none;
-    caret-color: #f6d78c;
+    caret-color: #f5db8f;
   }
   .la-lock-input::placeholder {
-    color: rgba(230, 216, 247, 0.55);
+    color: rgba(204, 213, 242, 0.55);
     font-size: 16px;
     font-weight: 600;
     letter-spacing: 0;
   }
   .la-lock-input:focus {
-    border-color: #f6d78c;
+    border-color: #f5db8f;
     background: rgba(255, 255, 255, 0.12);
-    box-shadow: 0 0 0 3px rgba(246, 213, 142, 0.26);
+    box-shadow: 0 0 0 3px rgba(233, 202, 134, 0.26);
   }
   .la-lock-eye {
     flex: 0 0 auto;
     width: 56px;
     height: 56px;
     border-radius: 16px;
-    border: 1.5px solid rgba(246, 213, 142, 0.45);
+    border: 1.5px solid rgba(233, 202, 134, 0.45);
     background: rgba(255, 255, 255, 0.08);
-    color: #fff5df;
+    color: #fbf0d1;
     font-size: 20px;
     line-height: 1;
     cursor: pointer;
@@ -1626,14 +1629,14 @@
     margin-top: 10px;
     border: none;
     border-radius: 16px;
-    background: linear-gradient(135deg, #e9c473 0%, #f8e3a8 45%, #c8963f 100%);
-    color: #2a173f;
+    background: linear-gradient(135deg, #f1d68f 0%, #f5e3a6 45%, #d5b264 100%);
+    color: #0e113e;
     font-family: inherit;
     font-size: 18px;
     font-weight: 800;
     letter-spacing: 0.01em;
     cursor: pointer;
-    box-shadow: 0 10px 24px rgba(212, 166, 86, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    box-shadow: 0 10px 24px rgba(233, 202, 134, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.5);
   }
   .la-lock-btn:active { transform: scale(0.98); }
   .la-lock-btn:disabled { opacity: 0.72; cursor: default; transform: none; }
@@ -1641,7 +1644,7 @@
     margin: 14px 0 0;
     font-size: 13px;
     line-height: 1.5;
-    color: rgba(214, 200, 235, 0.78);
+    color: rgba(204, 213, 242, 0.78);
   }
   @media (prefers-reduced-motion: reduce) {
     .la-lock-card.la-shake { animation: none; }
@@ -1655,21 +1658,21 @@
       <svg class="vt-splash-art" viewBox="0 0 240 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
           <linearGradient id="vtGold" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#fff6d6"/>
-            <stop offset="0.32" stop-color="#f5d680"/>
-            <stop offset="0.58" stop-color="#d4a656"/>
-            <stop offset="0.8" stop-color="#b07a33"/>
-            <stop offset="1" stop-color="#f6dda0"/>
+            <stop offset="0" stop-color="#fbf3ca"/>
+            <stop offset="0.32" stop-color="#f7de8d"/>
+            <stop offset="0.58" stop-color="#e9ca86"/>
+            <stop offset="0.8" stop-color="#bf9145"/>
+            <stop offset="1" stop-color="#f4de9f"/>
           </linearGradient>
           <linearGradient id="vtCardFace" x1="0" y1="0" x2="0.4" y2="1">
-            <stop offset="0" stop-color="#50308f"/>
-            <stop offset="0.5" stop-color="#2e1656"/>
-            <stop offset="1" stop-color="#1c0d39"/>
+            <stop offset="0" stop-color="#1b3d98"/>
+            <stop offset="0.5" stop-color="#0a1e5f"/>
+            <stop offset="1" stop-color="#030630"/>
           </linearGradient>
           <radialGradient id="vtAura" cx="0.5" cy="0.5" r="0.5">
-            <stop offset="0" stop-color="#f6d78c" stop-opacity="0.42"/>
-            <stop offset="0.42" stop-color="#9c6ae0" stop-opacity="0.3"/>
-            <stop offset="1" stop-color="#1a102b" stop-opacity="0"/>
+            <stop offset="0" stop-color="#f5db8f" stop-opacity="0.42"/>
+            <stop offset="0.42" stop-color="#7c98f0" stop-opacity="0.3"/>
+            <stop offset="1" stop-color="#0b1026" stop-opacity="0"/>
           </radialGradient>
           <mask id="vtMoonMask">
             <rect x="0" y="0" width="240" height="300" fill="#000"/>
@@ -1690,7 +1693,7 @@
         <circle cx="120" cy="146" r="120" fill="none" stroke="url(#vtGold)" stroke-width="0.8" opacity="0.16"/>
 
         <!-- 타로 카드 -->
-        <rect x="50" y="44" width="140" height="200" rx="17" fill="#0c0619" opacity="0.55" filter="url(#vtSoftGlow)"/>
+        <rect x="50" y="44" width="140" height="200" rx="17" fill="#040813" opacity="0.55" filter="url(#vtSoftGlow)"/>
         <rect x="50" y="44" width="140" height="200" rx="17" fill="url(#vtCardFace)" stroke="url(#vtGold)" stroke-width="4.2"/>
         <rect x="59.5" y="53.5" width="121" height="181" rx="10.5" fill="none" stroke="url(#vtGold)" stroke-width="1.1" opacity="0.72"/>
 
@@ -1769,15 +1772,15 @@
       <svg class="la-lock-emblem" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
           <linearGradient id="laLockGold" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#fff6d6"/>
-            <stop offset="0.32" stop-color="#f5d680"/>
-            <stop offset="0.6" stop-color="#d4a656"/>
-            <stop offset="0.82" stop-color="#b07a33"/>
-            <stop offset="1" stop-color="#f6dda0"/>
+            <stop offset="0" stop-color="#fbf3ca"/>
+            <stop offset="0.32" stop-color="#f7de8d"/>
+            <stop offset="0.6" stop-color="#e9ca86"/>
+            <stop offset="0.82" stop-color="#bf9145"/>
+            <stop offset="1" stop-color="#f4de9f"/>
           </linearGradient>
           <radialGradient id="laLockAura" cx="0.5" cy="0.5" r="0.5">
-            <stop offset="0" stop-color="#f6d78c" stop-opacity="0.4"/>
-            <stop offset="1" stop-color="#1a102b" stop-opacity="0"/>
+            <stop offset="0" stop-color="#f5db8f" stop-opacity="0.4"/>
+            <stop offset="1" stop-color="#0b1026" stop-opacity="0"/>
           </radialGradient>
           <mask id="laLockMoonMask">
             <rect width="80" height="80" fill="#000"/>
@@ -1789,9 +1792,9 @@
         <circle cx="40" cy="40" r="35" fill="none" stroke="url(#laLockGold)" stroke-width="1.2" stroke-dasharray="0.5 6" opacity="0.7"/>
         <circle cx="38" cy="41" r="19" fill="url(#laLockGold)" mask="url(#laLockMoonMask)"/>
         <path d="M56 20 l2.4 6.6 6.6 2.4 -6.6 2.4 -2.4 6.6 -2.4 -6.6 -6.6 -2.4 6.6 -2.4 z" fill="url(#laLockGold)"/>
-        <circle cx="22" cy="56" r="1.7" fill="#fff2cc"/>
-        <circle cx="60" cy="58" r="1.4" fill="#fff2cc"/>
-        <circle cx="54" cy="48" r="1.1" fill="#fff2cc"/>
+        <circle cx="22" cy="56" r="1.7" fill="#fbefc3"/>
+        <circle cx="60" cy="58" r="1.4" fill="#fbefc3"/>
+        <circle cx="54" cy="48" r="1.1" fill="#fbefc3"/>
       </svg>
       <h2 class="la-lock-title" id="laLockTitle">아스트라 오라클</h2>
       <p class="la-lock-sub">초대받은 분만 들어올 수 있어요.<br/>암호 코드를 입력해 주세요.</p>
@@ -2123,7 +2126,7 @@
     <section id="dictTab" class="panel hidden">
       <div class="panel-title">
         <span>📖 타로 78장 완전 도감</span>
-        <span id="dictCount" style="font-size:13px; color:#6b5f84;">78장</span>
+        <span id="dictCount" style="font-size:13px; color:#526082;">78장</span>
       </div>
       <input type="text" id="dictSearch" class="q-input" placeholder="카드 이름·키워드 검색 (예: 연인)" />
       <div class="dict-filters">
@@ -2143,7 +2146,7 @@
         <span>🗂️ 내가 뽑은 점술 기록</span>
         <button type="button" id="clearHistBtn" class="del-mini">전체 비우기</button>
       </div>
-      <div style="font-size:14px; line-height:1.55; color:#5f5378; margin:-4px 0 12px;">⏳ 타로·레노먼드·오라클·룬·주역에서 뽑은 기록이 모두 여기에 모이며, 하루(24시간)가 지나면 자동으로 사라져요.</div>
+      <div style="font-size:14px; line-height:1.55; color:#465477; margin:-4px 0 12px;">⏳ 타로·레노먼드·오라클·룬·주역에서 뽑은 기록이 모두 여기에 모이며, 하루(24시간)가 지나면 자동으로 사라져요.</div>
       <div id="historyList"></div>
     </section>
 
@@ -2190,7 +2193,7 @@
     <section id="lenDictTab" class="panel hidden">
       <div class="panel-title">
         <span>📖 레노먼드 36장 완전 도감</span>
-        <span id="lenDictCount" style="font-size:14px; color:#6b5f84;">36장</span>
+        <span id="lenDictCount" style="font-size:14px; color:#526082;">36장</span>
       </div>
       <input type="text" id="lenDictSearch" class="q-input" placeholder="이름·키워드 검색 (예: 클로버)" />
       <div class="dict-filters" id="lenDictFilters">
@@ -2245,7 +2248,7 @@
     <section id="oraDictTab" class="panel hidden">
       <div class="panel-title">
         <span>📖 오라클 40장 완전 도감</span>
-        <span id="oraDictCount" style="font-size:14px; color:#6b5f84;">40장</span>
+        <span id="oraDictCount" style="font-size:14px; color:#526082;">40장</span>
       </div>
       <input type="text" id="oraDictSearch" class="q-input" placeholder="제목·키워드 검색 (예: 보름달)" />
       <div class="dict-filters" id="oraDictFilters">
@@ -2294,7 +2297,7 @@
     <section id="runDictTab" class="panel hidden">
       <div class="panel-title">
         <span>📖 엘더 푸타르크 24룬 완전 도감</span>
-        <span id="runDictCount" style="font-size:14px; color:#6b5f84;">24룬</span>
+        <span id="runDictCount" style="font-size:14px; color:#526082;">24룬</span>
       </div>
       <input type="text" id="runDictSearch" class="q-input" placeholder="룬 이름·키워드 검색 (예: 페후)" />
       <div class="dict-filters" id="runDictFilters">
@@ -2354,7 +2357,7 @@
     <section id="ichDictTab" class="panel hidden">
       <div class="panel-title">
         <span>📖 주역 64괘 완전 도감</span>
-        <span id="ichDictCount" style="font-size:14px; color:#6b5f84;">64괘</span>
+        <span id="ichDictCount" style="font-size:14px; color:#526082;">64괘</span>
       </div>
       <input type="text" id="ichDictSearch" class="q-input" placeholder="괘 이름·한자 검색 (예: 중천건)" />
       <div class="dict-filters" id="ichDictFilters">
@@ -2390,7 +2393,7 @@
   <div id="extraModal" class="modal-backdrop hidden">
     <div class="modal-card">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; gap:8px;">
-        <span id="extraModalTag" style="font-size:14px; font-weight:800; color:#6b4a8f;"></span>
+        <span id="extraModalTag" style="font-size:14px; font-weight:800; color:#384492;"></span>
         <button type="button" id="closeExtraModal" class="del-mini" style="font-size:15px; padding:6px 12px; flex-shrink:0;">닫기 ✕</button>
       </div>
       <div id="extraModalBody"></div>
@@ -2576,11 +2579,11 @@
           if (svg) return `<div class="face-svg card-art">${svg}</div>`;
         }
         let icon = "✨";
-        let color = "#b47b2a";
+        let color = "#c2923a";
         if (card.arcana === "major") {
           const majorIcons = ["🎒","🪄","🌙","👑","🏛️","🗝️","💞","🛡️","🦁","🏮","🎡","⚖️","🙃","🌅","🏺","⛓️","⚡","⭐","🌕","☀️","📯","🌍"];
           icon = majorIcons[card.id] || "✨";
-          color = "#8b5a14";
+          color = "#7c5d22";
         } else if (card.arcana === "wands") {
           icon = "🔥";
           color = "#c24927";
@@ -2592,7 +2595,7 @@
           color = "#4b5a78";
         } else if (card.arcana === "pentacles") {
           icon = "🪙";
-          color = "#9e7419";
+          color = "#a4852a";
         }
         return `<div class="face-svg" style="display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;">
           <div style="font-size:11px; font-weight:800; color:${color}; letter-spacing:0.04em;">${card.num}</div>
@@ -3079,7 +3082,7 @@
         const showMoney = topicFilter === "all" || topicFilter === "money";
 
         return `
-          ${roleTitle ? `<div style="font-size:12.5px; font-weight:800; color:#8b5a14; margin-bottom:8px;">📍 ${roleTitle}</div>` : ""}
+          ${roleTitle ? `<div style="font-size:12.5px; font-weight:800; color:#7c5d22; margin-bottom:8px;">📍 ${roleTitle}</div>` : ""}
           <div class="detail-head">
             <div class="big-face ${isRev ? "rev" : ""}">${getCardIconSvg(card)}</div>
             <div>
@@ -3206,7 +3209,7 @@
         const list = loadReadings();
         const box = document.getElementById("historyList");
         if (!list.length) {
-          box.innerHTML = `<div style="text-align:center; padding:26px 10px; color:#776b91; font-size:14.5px; line-height:1.6; word-break:keep-all; overflow-wrap:break-word;">아직 뽑은 점술 기록이 없어요.<br>타로·레노먼드·오라클·룬·주역 중 하나를 골라 첫 카드를 뽑아 보세요!</div>`;
+          box.innerHTML = `<div style="text-align:center; padding:26px 10px; color:#3a4665; font-size:14.5px; line-height:1.6; word-break:keep-all; overflow-wrap:break-word;">아직 뽑은 점술 기록이 없어요.<br>타로·레노먼드·오라클·룬·주역 중 하나를 골라 첫 카드를 뽑아 보세요!</div>`;
           return;
         }
         box.innerHTML = list.map((item, idx) => {
@@ -3892,7 +3895,7 @@
 
       function buildLenDetail(card, roleTitle) {
         return `
-          ${roleTitle ? `<div style="font-size:13.5px; font-weight:800; color:#8b5a14; margin-bottom:8px;">📍 ${esc(roleTitle)}</div>` : ""}
+          ${roleTitle ? `<div style="font-size:13.5px; font-weight:800; color:#7c5d22; margin-bottom:8px;">📍 ${esc(roleTitle)}</div>` : ""}
           <div class="detail-head">
             ${lenFaceHtml(card, true)}
             <div style="min-width:0;">
@@ -3983,7 +3986,7 @@
                 <div class="dict-item-kw">${esc(c.kw.slice(0, 2).join(" · "))}</div>
               </div>
             </div>
-          </button>`).join("") : `<div style="grid-column:1/-1; text-align:center; padding:20px; color:#776b91; font-size:14.5px;">검색 결과가 없습니다.</div>`;
+          </button>`).join("") : `<div style="grid-column:1/-1; text-align:center; padding:20px; color:#3a4665; font-size:14.5px;">검색 결과가 없습니다.</div>`;
         grid.querySelectorAll("[data-lencid]").forEach(btn => {
           btn.addEventListener("click", () => {
             const c = LEN.find(x => x.id === Number(btn.dataset.lencid));
@@ -4188,7 +4191,7 @@
 
       function buildOraDetail(card, roleTitle) {
         return `
-          ${roleTitle ? `<div style="font-size:13.5px; font-weight:800; color:#8b5a14; margin-bottom:8px;">📍 ${esc(roleTitle)}</div>` : ""}
+          ${roleTitle ? `<div style="font-size:13.5px; font-weight:800; color:#7c5d22; margin-bottom:8px;">📍 ${esc(roleTitle)}</div>` : ""}
           <div class="detail-head">
             ${oraFaceHtml(card, true)}
             <div style="min-width:0;">
@@ -4380,7 +4383,7 @@
                 <div class="dict-item-kw">${esc(c.kw.slice(0, 2).join(" · "))}</div>
               </div>
             </div>
-          </button>`).join("") : `<div style="grid-column:1/-1; text-align:center; padding:20px; color:#776b91; font-size:14.5px;">검색 결과가 없습니다.</div>`;
+          </button>`).join("") : `<div style="grid-column:1/-1; text-align:center; padding:20px; color:#3a4665; font-size:14.5px;">검색 결과가 없습니다.</div>`;
         grid.querySelectorAll("[data-oracid]").forEach(btn => {
           btn.addEventListener("click", () => {
             const c = ORA.find(x => x.id === Number(btn.dataset.oracid));
@@ -4539,7 +4542,7 @@
           </div>`;
         }
         return `
-          ${roleTitle ? `<div style="font-size:13.5px; font-weight:800; color:#8b5a14; margin-bottom:8px;">📍 ${esc(roleTitle)}</div>` : ""}
+          ${roleTitle ? `<div style="font-size:13.5px; font-weight:800; color:#7c5d22; margin-bottom:8px;">📍 ${esc(roleTitle)}</div>` : ""}
           ${dirControl}
           <div class="detail-head">
             <div class="rune-stone-big ${dir ? "rev" : ""}"><span class="rune-glyph">${rune.char}</span></div>
@@ -4762,7 +4765,7 @@
             <div class="dict-item-top"><span>${r.num}번</span><span>${r.reversible ? "정·역방향" : "대칭형"}</span></div>
             <div class="dict-item-name"><span style="font-size:23px; line-height:1;">${r.char}</span> ${esc(r.name)}</div>
             <div class="dict-item-kw">${esc(r.kwUp.slice(0, 2).join(" · "))}</div>
-          </button>`).join("") : `<div style="grid-column:1/-1; text-align:center; padding:20px; color:#776b91; font-size:14.5px;">검색 결과가 없습니다.</div>`;
+          </button>`).join("") : `<div style="grid-column:1/-1; text-align:center; padding:20px; color:#3a4665; font-size:14.5px;">검색 결과가 없습니다.</div>`;
         grid.querySelectorAll("[data-runcid]").forEach(btn => {
           btn.addEventListener("click", () => {
             const r = RUN.find(x => x.id === Number(btn.dataset.runcid));
@@ -5106,7 +5109,7 @@
           ${changed ? `<div class="hex-result-card" style="margin-top:12px; padding-top:12px; border-top:1px solid var(--line);">
             <div class="hex-glyph-sm" aria-hidden="true">${changed.unicode}</div>
             <div style="min-width:0;">
-              <div style="font-size:16px; font-weight:800; color:#2b1f44;">지괘 · ${changed.num}. ${esc(changed.name)} <span class="hex-hanja">${esc(changed.hanja)}</span></div>
+              <div style="font-size:16px; font-weight:800; color:#182649;">지괘 · ${changed.num}. ${esc(changed.name)} <span class="hex-hanja">${esc(changed.hanja)}</span></div>
               <div class="hex-meta-line">상괘 ${changed.upperSymbol} ${esc(changed.upper)} · 하괘 ${changed.lowerSymbol} ${esc(changed.lower)} · 효 패턴 ${changed.bits}</div>
             </div>
           </div>` : ""}`;
@@ -5187,7 +5190,7 @@
             <div class="ich-dict-face" aria-hidden="true">${h.unicode}</div>
             <div class="dict-item-name">${esc(h.name)}</div>
             <div class="dict-item-kw">${esc(h.hanja)} · ${esc(h.core.slice(0, 26))}…</div>
-          </button>`).join("") : `<div style="grid-column:1/-1; text-align:center; padding:20px; color:#776b91; font-size:14.5px;">검색 결과가 없습니다.</div>`;
+          </button>`).join("") : `<div style="grid-column:1/-1; text-align:center; padding:20px; color:#3a4665; font-size:14.5px;">검색 결과가 없습니다.</div>`;
         grid.querySelectorAll("[data-ichcid]").forEach(btn => {
           btn.addEventListener("click", () => {
             const h = ICH.find(x => x.num === Number(btn.dataset.ichcid));
@@ -5547,8 +5550,8 @@
       height: 36px;
       border-radius: 50%;
       border: 1.5px solid rgba(255, 255, 255, 0.7);
-      background: rgba(38, 26, 62, 0.85);
-      color: #fff3d6;
+      background: rgba(11, 16, 38, 0.85);
+      color: #fbefca;
       font-size: 18px;
       display: flex;
       align-items: center;
@@ -5567,10 +5570,10 @@
       align-items: center;
       gap: 8px;
       background: rgba(255, 255, 255, 0.95);
-      color: #2b1d42;
+      color: #162147;
       padding: 7px 12px;
       border-radius: 999px;
-      border: 1.5px solid rgba(212, 166, 86, 0.55);
+      border: 1.5px solid rgba(233, 202, 134, 0.55);
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
       font-size: 12.5px;
       font-weight: 700;
@@ -5578,8 +5581,8 @@
     .bgm-panel.hidden { display: none !important; }
     .bgm-toggle-btn {
       border: none;
-      background: #f2eafb;
-      color: #362457;
+      background: #e1e7f6;
+      color: #1a2b5d;
       border-radius: 999px;
       padding: 4px 9px;
       font-family: inherit;
@@ -5590,7 +5593,7 @@
     }
     .bgm-range {
       width: 82px;
-      accent-color: #8c52c9;
+      accent-color: #324ed8;
       cursor: pointer;
     }
   </style>
